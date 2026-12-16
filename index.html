@@ -624,6 +624,7 @@ nav.scrolled .hamburger span { background: var(--black); }
 }
 .razz-report-close strong { color: var(--white); font-weight: 500; }
 .razz-report-right { display: flex; flex-direction: column; align-items: center; }
+.rr-signup { width: 100%; max-width: 460px; min-height: 340px; }
 .razz-report-learn-more {
   display: inline-block; margin-top: 12px; font-size: 0.82rem; font-weight: 600;
   color: var(--blue); text-decoration: none; letter-spacing: 0.3px; transition: color 0.2s;
@@ -1118,11 +1119,29 @@ footer {
         <span class="razz-pillar"><strong>[Z]</strong>ero-In</span>
         <span class="razz-pillar"><strong>[Z]</strong>oom-Out</span>
       </div>
-      <p class="razz-report-close">Understand the market as it is, not as it's sold.<br><strong>Less noise. More signal.</strong><br><strong>One email, every other week.</strong></p>
+      <p class="razz-report-close">Understand the market as it is, not as it's sold.<br><strong>Less noise. More signal.</strong><br><strong>One email, once a month.</strong></p>
     </div>
     <div class="razz-report-right">
-      <script async src="https://subscribe-forms.beehiiv.com/embed.js"></script>
-      <iframe src="https://subscribe-forms.beehiiv.com/c490c18d-a98e-41fe-b23b-adacd138f35b" class="beehiiv-embed" data-test-id="beehiiv-embed" frameborder="0" scrolling="no" style="width: 443px; height: 90px; margin: 0; border-radius: 10px !important; background-color: transparent; box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05); max-width: 100%;"></iframe>
+      <!-- RAZZ Report signup: GHL form "RAZZ Report Signup"; GHL workflow tags submitters razz-report -->
+      <div class="rr-signup">
+        <iframe
+          src="https://api.leadconnectorhq.com/widget/form/UzHaXN1qPEgLkxsT2b3U"
+          style="width:100%;height:100%;border:none;border-radius:10px"
+          id="inline-UzHaXN1qPEgLkxsT2b3U"
+          data-layout="{'id':'INLINE'}"
+          data-trigger-type="alwaysShow"
+          data-trigger-value=""
+          data-activation-type="alwaysActivated"
+          data-activation-value=""
+          data-deactivation-type="neverDeactivate"
+          data-deactivation-value=""
+          data-form-name="RAZZ Report Signup"
+          data-height="340"
+          data-layout-iframe-id="inline-UzHaXN1qPEgLkxsT2b3U"
+          data-form-id="UzHaXN1qPEgLkxsT2b3U"
+          title="RAZZ Report Signup">
+        </iframe>
+      </div>
     </div>
   </div>
   <div class="rr-accordion-wrapper fade-up">
@@ -1542,7 +1561,7 @@ function loadRazzIssues(){
 </style>
 <script src="https://widgets.leadconnectorhq.com/loader.js" data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="6a28378817728c1e13c1af1d"></script>
 
-<!-- GHL Booking Widget embed -->
+<!-- GHL form + booking widget embed (sizes the iframes) -->
 <script src="https://link.msgsndr.com/js/form_embed.js" type="text/javascript"></script>
 </body>
 </html>
