@@ -1,0 +1,128 @@
+[
+ {
+  "slug": "the-jungle",
+  "title": "The Jungle",
+  "subtitle": "navigating the concrete jungle that is the condo market.",
+  "number": 7,
+  "date": "2026-05-01",
+  "series": "The RAZZ Report",
+  "url": "/report/the-jungle/"
+ },
+ {
+  "slug": "the-squeeze",
+  "title": "The Squeeze",
+  "subtitle": "When the cure doesn't match the disease.",
+  "number": 6,
+  "date": "2026-03-27",
+  "series": "The RAZZ Report",
+  "url": "/report/the-squeeze/"
+ },
+ {
+  "slug": "the-renewal",
+  "title": "The Renewal",
+  "subtitle": "Oil, rates, and real estate. Oh, and jobs... or lack thereof.",
+  "number": 5,
+  "date": "2026-03-13",
+  "series": "The RAZZ Report",
+  "url": "/report/the-renewal/"
+ },
+ {
+  "slug": "the-firesale",
+  "title": "The Firesale",
+  "subtitle": "The assignment discount isn’t competing against resale... it’s competing against the fine print.",
+  "number": 4,
+  "date": "2026-02-27",
+  "series": "The RAZZ Report",
+  "url": "/report/the-firesale/"
+ },
+ {
+  "slug": "the-overhang",
+  "title": "The Overhang",
+  "subtitle": "What stalled presales and small-unit oversupply mean for renters and landlords in the Greater Toronto Area",
+  "number": 3,
+  "date": "2026-02-13",
+  "series": "The RAZZ Report",
+  "url": "/report/the-overhang/"
+ },
+ {
+  "slug": "the-bet",
+  "title": "The Bet",
+  "subtitle": "Real Estate Isn't Dead. Speculation Is.",
+  "number": 2,
+  "date": "2026-01-29",
+  "series": "The RAZZ Report",
+  "url": "/report/the-bet/"
+ },
+ {
+  "slug": "the-adjustment",
+  "title": "The Adjustment",
+  "subtitle": "The GTA real estate market in its least glamorous phase: reality.",
+  "number": 1,
+  "date": "2026-01-15",
+  "series": "The RAZZ Report",
+  "url": "/report/the-adjustment/"
+ },
+ {
+  "slug": "no-more-rate-cuts",
+  "title": "No more rate cuts",
+  "subtitle": "*gulp*",
+  "number": null,
+  "date": "2025-07-18",
+  "series": "Show & Sell",
+  "url": "/report/no-more-rate-cuts/"
+ },
+ {
+  "slug": "show-and-sell-march-2025",
+  "title": "Tariffic",
+  "subtitle": "",
+  "number": null,
+  "date": "2025-03-28",
+  "series": "Show & Sell",
+  "url": "/report/show-and-sell-march-2025/"
+ },
+ {
+  "slug": "show-and-sell-february-2025",
+  "title": "Tariffs, Tartan, and Time",
+  "subtitle": "",
+  "number": null,
+  "date": "2025-02-26",
+  "series": "Show & Sell",
+  "url": "/report/show-and-sell-february-2025/"
+ },
+ {
+  "slug": "show-and-sell-july-2024",
+  "title": "Show & Sell, July 2024",
+  "subtitle": "",
+  "number": null,
+  "date": "2024-07-31",
+  "series": "Show & Sell",
+  "url": "/report/show-and-sell-july-2024/"
+ },
+ {
+  "slug": "show-and-sell-june-2024",
+  "title": "Show & Sell, June 2024",
+  "subtitle": "",
+  "number": null,
+  "date": "2024-06-27",
+  "series": "Show & Sell",
+  "url": "/report/show-and-sell-june-2024/"
+ },
+ {
+  "slug": "show-and-sell-may-2024",
+  "title": "Show & Sell, May 2024",
+  "subtitle": "",
+  "number": null,
+  "date": "2024-05-24",
+  "series": "Show & Sell",
+  "url": "/report/show-and-sell-may-2024/"
+ },
+ {
+  "slug": "show-and-sell-april-2024",
+  "title": "Show & Sell, April 2024",
+  "subtitle": "",
+  "number": null,
+  "date": "2024-04-17",
+  "series": "Show & Sell",
+  "url": "/report/show-and-sell-april-2024/"
+ }
+]

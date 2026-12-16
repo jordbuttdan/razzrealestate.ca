@@ -1152,6 +1152,7 @@ footer {
       <div class="rr-issues-list" id="rrIssuesList">
         <div class="rr-loading">Loading issues...</div>
       </div>
+      <a href="/report/" class="razz-report-learn-more">See every issue in the archive &rarr;</a>
     </div>
   </div>
 </section>
@@ -1495,54 +1496,28 @@ footer {
 })();
 </script>
 <script>
-function parseAndRenderIssues(xml){
-  var list = document.getElementById('rrIssuesList');
-  var doc = new DOMParser().parseFromString(xml, 'text/xml');
-  var items = doc.querySelectorAll('item');
-  if(!items.length) throw new Error('empty');
-  var html = '';
-  var count = Math.min(items.length, 6);
-  for(var i = 0; i < count; i++){
-    var title = items[i].querySelector('title').textContent;
-    var link = items[i].querySelector('link').textContent;
-    var pubDate = items[i].querySelector('pubDate');
-    var desc = items[i].querySelector('description');
-    var dateStr = '';
-    if(pubDate){
-      var d = new Date(pubDate.textContent);
-      dateStr = d.toLocaleDateString('en-US', {month:'short', day:'numeric', year:'numeric'});
-    }
-    var descText = '';
-    if(desc){
-      var tmp = document.createElement('div');
-      tmp.innerHTML = desc.textContent;
-      descText = tmp.textContent.trim().substring(0, 160);
-      if(desc.textContent.length > 160) descText += '...';
-    }
-    html += '<a href="' + link + '" target="_blank" rel="noopener" class="rr-issue-link">';
-    if(dateStr) html += '<span class="rr-issue-date">' + dateStr + '</span>';
-    html += '<span class="rr-issue-title">' + title + '</span>';
-    if(descText) html += '<span class="rr-issue-desc">' + descText + '</span>';
-    html += '</a>';
-  }
-  list.innerHTML = html;
-}
 function loadRazzIssues(){
+  // Issues live on this site at /report/ (built by razz-report/archive.py).
   var list = document.getElementById('rrIssuesList');
-  var directUrl = 'https://rss.beehiiv.com/feeds/UBFes4EH2v.xml';
-  var proxyUrl = 'https://api.allorigins.win/raw?url=' + encodeURIComponent(directUrl);
-  // Try direct first, fallback to CORS proxy
-  fetch(directUrl).then(function(r){
-    if(!r.ok) throw new Error('direct failed');
-    return r.text();
-  }).then(parseAndRenderIssues).catch(function(){
-    // Fallback: CORS proxy
-    fetch(proxyUrl).then(function(r){
-      if(!r.ok) throw new Error('proxy failed');
-      return r.text();
-    }).then(parseAndRenderIssues).catch(function(){
-      list.innerHTML = '<a href="https://razzrealestate.beehiiv.com" target="_blank" rel="noopener" class="rr-issue-link"><span class="rr-issue-title">View all issues on The RAZZ Report &rarr;</span></a>';
+  var esc = function(t){ var d = document.createElement('div'); d.textContent = t || ''; return d.innerHTML; };
+  fetch('/report/issues.json').then(function(r){
+    if(!r.ok) throw new Error('archive');
+    return r.json();
+  }).then(function(items){
+    var html = '';
+    items.slice(0, 6).forEach(function(it){
+      var d = new Date(it.date + 'T12:00:00');
+      var dateStr = d.toLocaleDateString('en-CA', { month: 'short', day: 'numeric', year: 'numeric' });
+      var tag = it.number ? '#' + it.number + ' &middot; ' : '';
+      html += '<a href="' + it.url + '" class="rr-issue-link">';
+      html += '<span class="rr-issue-date">' + tag + dateStr + '</span>';
+      html += '<span class="rr-issue-title">' + esc(it.title) + '</span>';
+      if(it.subtitle) html += '<span class="rr-issue-desc">' + esc(it.subtitle) + '</span>';
+      html += '</a>';
     });
+    list.innerHTML = html;
+  }).catch(function(){
+    list.innerHTML = '';
   });
 }
 </script>
